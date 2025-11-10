@@ -1,0 +1,57 @@
+========================================
+GITHUB PE CODE PUSH KARNE KA TARIKA
+========================================
+
+Problem: Repository "task-hub" exist nahi karti
+
+Solution: Pehle repository banayein
+
+========================================
+STEP 1: REPOSITORY BANAYEIN
+========================================
+
+Browser mein page khul gaya hai (your repositories)
+
+1. Green button "New" click karein
+2. Repository name: task-hub
+3. Description: Full Stack Task Management App
+4. Public select karein
+5. "Create repository" button click karein
+
+========================================
+STEP 2: PUSH COMMAND
+========================================
+
+Repository banne ke baad terminal mein:
+
+git push -u origin main
+
+========================================
+YA EXISTING REPOSITORY USE KAREIN
+========================================
+
+Agar aapke paas already koi repository hai jisme push karna hai:
+
+1. Repository ka naam batayein
+2. Main us repository mein push kar dunga
+
+Example repositories:
+- task-hub (naya banana padega)
+- taskingApp (naya banana padega)
+- ya koi existing repository
+
+========================================
+QUICK FIX
+========================================
+
+Sabse aasan tarika:
+
+1. GitHub pe jaayein
+2. "New" repository button click karein
+3. Naam: task-hub
+4. Create karein
+5. Terminal mein: git push -u origin main
+
+Done! ✅
+
+========================================

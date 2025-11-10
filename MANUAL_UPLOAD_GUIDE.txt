@@ -1,0 +1,75 @@
+========================================
+MANUAL UPLOAD GUIDE - GITHUB
+========================================
+
+STEP 1: FILES SELECT KAREIN
+----------------------------
+Upload karne ke liye yeh folders/files:
+
+✅ backend/
+✅ frontend/
+✅ mobile-app/
+✅ README.md
+✅ .gitignore
+✅ EXPO_SETUP_GUIDE.md
+✅ MOBILE_APP_INSTRUCTIONS.md
+✅ START_MOBILE_APP.md
+
+UPLOAD MAT KAREIN:
+❌ .git/ folder (important!)
+❌ node_modules/ folder
+❌ .expo/ folder
+
+========================================
+STEP 2: GITHUB PE UPLOAD
+----------------------------
+
+1. Repository pe jaayein: https://github.com/alidaniyal248/task-hub
+2. "Add file" button click karein
+3. "Upload files" select karein
+4. Files drag & drop karein ya select karein
+5. Commit message: "Initial commit - Full stack task management app"
+6. "Commit changes" button click karein
+
+========================================
+ALTERNATIVE: ZIP METHOD
+----------------------------
+
+1. Backend, frontend, mobile-app folders ko select karein
+2. Right-click → "Send to" → "Compressed (zipped) folder"
+3. GitHub pe upload karein
+4. GitHub automatically extract kar dega
+
+========================================
+IMPORTANT NOTES
+----------------------------
+
+- .git folder KABHI upload mat karein
+- node_modules folder upload mat karein (bahut bada hai)
+- Sirf source code aur documentation upload karein
+- README.md zaroor upload karein
+
+========================================
+AFTER UPLOAD
+----------------------------
+
+Repository mein yeh structure dikhega:
+
+task-hub/
+├── backend/
+│   ├── server.js
+│   └── package.json
+├── frontend/
+│   ├── login.html
+│   ├── admin-dashboard.html
+│   └── employee-dashboard.html
+├── mobile-app/
+│   ├── App.js
+│   ├── package.json
+│   └── screens/
+├── README.md
+└── Documentation files
+
+Done! ✅
+
+========================================

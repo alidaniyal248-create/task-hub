@@ -1,0 +1,91 @@
+========================================
+SABSE AASAN TARIKA - GITHUB DESKTOP
+========================================
+
+OPTION 1: GITHUB DESKTOP (RECOMMENDED)
+========================================
+
+Step 1: Download GitHub Desktop
+--------------------------------
+https://desktop.github.com/
+
+Step 2: Install aur Login karein
+---------------------------------
+- Install karein
+- GitHub account se login karein
+
+Step 3: Repository Add karein
+------------------------------
+1. File → Add Local Repository
+2. Folder select karein: C:\Users\PMYLS\OneDrive\Desktop\stitch_login_onboarding_screen
+3. "Publish repository" button click karein
+4. Repository name: task-hub
+5. Publish!
+
+Done! ✅ Automatically upload ho jayega
+
+========================================
+OPTION 2: SIMPLE COMMAND (TRY THIS)
+========================================
+
+Terminal mein yeh commands:
+
+git config --global user.name "alidaniyal248"
+git config --global user.email "your-email@example.com"
+git push -u origin main
+
+========================================
+OPTION 3: MANUAL ZIP UPLOAD
+========================================
+
+Step 1: Folder Compress karein
+-------------------------------
+1. Backend, frontend, mobile-app folders select karein
+2. Right-click → Send to → Compressed folder
+3. Name: task-hub-code.zip
+
+Step 2: GitHub pe Upload
+-------------------------
+1. Repository pe jaayein
+2. "Add file" → "Upload files"
+3. ZIP file drag karein
+4. Commit changes
+
+========================================
+OPTION 4: FRESH START
+========================================
+
+Agar kuch kaam nahi kar raha:
+
+1. Naya folder banayein: C:\task-hub
+2. Sab files copy karein (except .git folder)
+3. Terminal mein:
+
+cd C:\task-hub
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/alidaniyal248/task-hub.git
+git push -u origin main
+
+========================================
+CURRENT ISSUE
+========================================
+
+Problem: Repository GitHub pe exist nahi karti
+Solution: Pehle repository banayein ya GitHub Desktop use karein
+
+========================================
+RECOMMENDATION
+========================================
+
+GitHub Desktop sabse aasan hai:
+- No commands
+- Visual interface
+- Automatic authentication
+- One-click publish
+
+Download: https://desktop.github.com/
+
+========================================

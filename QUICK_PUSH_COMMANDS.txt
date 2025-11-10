@@ -1,0 +1,39 @@
+========================================
+GITHUB PUSH COMMANDS - COPY PASTE KAREIN
+========================================
+
+Step 1: GitHub pe repository banayein
+URL: https://github.com/new
+Name: task-hub
+
+Step 2: Yeh commands run karein (YOUR_USERNAME replace karein):
+
+git remote add origin https://github.com/YOUR_USERNAME/task-hub.git
+git push -u origin main
+
+========================================
+EXAMPLE (agar username "john" hai):
+========================================
+
+git remote add origin https://github.com/john/task-hub.git
+git push -u origin main
+
+========================================
+AGAR ERROR AAYE:
+========================================
+
+# Remote already exists error:
+git remote remove origin
+git remote add origin https://github.com/YOUR_USERNAME/task-hub.git
+git push -u origin main
+
+# Authentication error:
+# Personal Access Token use karein password ki jagah
+# GitHub Settings > Developer settings > Personal access tokens
+
+========================================
+READY TO PUSH! ✅
+========================================
+
+All files committed and ready!
+Just create GitHub repo and run commands above.
